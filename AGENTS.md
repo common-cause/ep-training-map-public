@@ -24,7 +24,7 @@ or data here.** A change to what the public map shows goes to ep-training-map
 
 ## The two branches
 
-- **`main`**: a normal project branch holding CLAUDE.md, README and `docs/`. It
+- **`main`**: a normal project branch holding AGENTS.md, README and `docs/`. It
   only changes by hand.
 - **`gh-pages`**: an orphan branch. ep-training-map's nightly **force-pushes it as
   a single commit** (it skips the push when the public hash is unchanged), and
@@ -43,6 +43,10 @@ checks staleness with `git log HEAD`, so a clone that stays on `main` sees none
 of the `gh-pages` churn.
 
 ## Data flow
+
+**Paused since 2026-11-01** (end of season, Rob's ruling). `gh-pages` still holds
+the 2026-10-31 build. Whether to replace it with a closing page or unpublish it
+is Rob's call; both options are in ep-training-map's HANDOFF.md.
 
 ```
 11:00 + 23:00 ET  ep-training-map publish (dispatch task nightly-publish; twice
@@ -77,10 +81,7 @@ Custom subdomain: none for now (Rob).
 
 This project has none of its own: no Civis jobs, no `.claude/dispatch.yaml`, no
 Task Scheduler entries. Its only scheduled activity is step 3 of
-ep-training-map's nightly. Izzy's pending request for a 12-hour refresh is an
-upstream change (bq-research → ep-airtable-utilities → ep-dashboards →
-ep-training-map, plus a fire-time grant from Rob), and the public build
-follows it automatically.
+ep-training-map's nightly, which ran every 12 hours in season and is off now.
 
 ## Key Files
 

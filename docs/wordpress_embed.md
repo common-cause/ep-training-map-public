@@ -43,9 +43,11 @@ update can't break the map and the map can't break the page.
 
 ## Updates
 
-The map refreshes itself twice a day (about 11am and 11pm Eastern), so there's nothing to do in WordPress
+During election season the map refreshes itself twice a day (about 11am and 11pm
+Eastern), so there's nothing to do in WordPress
 when trainings change. If the map looks empty or out of date, contact Rob.
-Don't edit the snippet to work around it.
+Don't edit the snippet to work around it. It has not refreshed since October 31,
+2026, the end of the 2026 season.
 
 ## Height
 
